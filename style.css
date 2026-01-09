@@ -1,0 +1,351 @@
+/* --------------------- Global style -------------------------- */
+
+* {
+  margin: 0px;
+}
+
+h1 {
+  padding-top: 150px;
+  margin-bottom: 30px;
+  font-size: 80px;
+  color: #a594f9;
+  font-family: "Dancing Script", "cursive";
+}
+
+h2 {
+  font-size: 50px;
+  color: #a594f9;
+  font-family: "Roboto", "sans-serif";
+  font-weight: 300;
+  padding-bottom: 40px;
+  padding-top: 10px;
+}
+
+h3 {
+  font-family: "Roboto", "sans-serif";
+  color: #624e88;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+hr {
+  border: dotted #a594f9 6px;
+  border-bottom: none;
+  width: 4%;
+  margin: 100px auto;
+}
+
+/* --------------Common style ------------------------ */
+
+.underline {
+  text-decoration: underline;
+}
+
+.short-para {
+  width: 30%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.clear-fix {
+  clear: both;
+}
+
+/* ------------- Top section style -------------------- */
+
+.top-section {
+  background-color: #e5d9f2;
+  text-align: center;
+  position: relative;
+}
+
+.cloud-left {
+  position: absolute;
+  bottom: 90px;
+  left: 60px;
+}
+
+.cloud-right {
+  position: absolute;
+  top: 40px;
+  right: 90px;
+}
+
+/* ------------- Middle section style -------------------- */
+
+.middle-section {
+  background-color: #f5efff;
+  text-align: center;
+  padding-top: 90px;
+}
+
+.bio img {
+  border-radius: 60px;
+}
+
+.design,
+.chilli {
+  width: 50%;
+  margin: auto;
+  text-align: left;
+}
+
+.design p,
+.chilli p {
+  margin-top: 20px;
+}
+
+.design img {
+  float: left;
+  width: 200px;
+  border-radius: 50%;
+  margin-right: 40px;
+  margin-bottom: 60px;
+}
+
+.chilli img {
+  float: right;
+  width: 200px;
+  margin-left: 40px;
+}
+
+/* ------------- bottom section style -------------------- */
+.cta {
+  padding-bottom: 90px;
+}
+
+.cta h3 {
+  padding-bottom: 40px;
+}
+
+.cta p {
+  padding-bottom: 60px;
+}
+
+.contact-btn {
+  display: inline-block;
+  padding: 18px 50px;
+  font-size: 18px;
+  font-family: "Roboto", "sans-serif";
+  color: white;
+  border-radius: 15px;
+  text-decoration: none;
+  background: #624e88;
+  transition: all 1s ease-out;
+}
+
+.contact-btn:hover {
+  color: pink;
+  font-size: 20px;
+}
+
+/* .contact-btn:hover {
+  color: pink;
+  padding: 24px 75px;
+  font-size: 24px;
+  rotate: 360deg;
+  transform: scale(2);
+} */
+
+/* ------------- Footer section style -------------------- */
+
+.footer {
+  background-color: #e5d9f2;
+  text-align: center;
+  padding-top: 50px;
+}
+
+.social {
+  color: #a594f9;
+  font-family: "Roboto", "sans-serif";
+  margin: 10px 20px;
+  text-decoration: none;
+}
+
+.social:hover {
+  color: palevioletred;
+}
+
+.footer p {
+  padding: 40px;
+  font-size: 18px;
+}
+
+/* ------------- Tablet Responsive section -------------------- */
+
+@media (max-width: 912px) {
+  .short-para {
+    width: 40%;
+  }
+}
+
+@media (max-width: 800px) {
+  h1 {
+    font-size: 80px;
+    padding-top: 60px;
+  }
+
+  h2 {
+    font-size: 50px;
+  }
+
+  .cloud-left {
+    display: none;
+  }
+
+  .cloud-right {
+    display: none;
+  }
+
+  .mountain {
+    width: 50%;
+  }
+
+  .bio img {
+    width: 25%;
+  }
+
+  .short-para {
+    width: 50%;
+  }
+
+  .design p,
+  .chilli p {
+    margin-top: 20px;
+    margin-bottom: 40px;
+  }
+
+  .design,
+  .chilli {
+    width: 70%;
+    text-align: center;
+    text-decoration: center;
+    margin: auto;
+  }
+
+  .chilli img {
+    float: none;
+    width: 40%;
+    margin: auto;
+    padding-bottom: 30px;
+  }
+
+  .design img {
+    float: none;
+    width: 40%;
+    margin: auto;
+    margin-bottom: 30px;
+  }
+
+  .cta h3 {
+    font-size: 18px;
+  }
+
+  .contact-btn {
+    padding: 15px 22px;
+    font-size: 18px;
+  }
+
+  .social {
+    font-size: 18px;
+    padding: 20px;
+  }
+
+  .footer p {
+    padding: 20px;
+  }
+}
+
+/* ------------- Mobile Responsive section -------------------- */
+
+@media (max-width: 518px) {
+  .short-para {
+    width: 80%;
+  }
+}
+
+@media (max-width: 400px) {
+  h1 {
+    font-size: 40px;
+    padding-top: 60px;
+  }
+
+  h2 {
+    font-size: 30px;
+  }
+
+  .cloud-left {
+    display: none;
+  }
+
+  .cloud-right {
+    display: none;
+  }
+
+  .mountain {
+    width: 70%;
+  }
+
+  .bio img {
+    width: 40%;
+  }
+
+  .short-para {
+    width: 100%;
+  }
+
+  .design p,
+  .chilli p {
+    margin-top: 20px;
+    margin-bottom: 40px;
+  }
+
+  .design,
+  .chilli {
+    width: 70%;
+    text-align: center;
+    text-decoration: center;
+    margin: auto;
+  }
+
+  .chilli img {
+    float: none;
+    width: 70%;
+    margin: auto;
+    padding-bottom: 10px;
+  }
+
+  .design img {
+    float: none;
+    width: 70%;
+    margin: auto;
+    padding-bottom: 10px;
+  }
+
+  .cta {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .cta h3 {
+    font-size: 16px;
+  }
+
+  .contact-btn {
+    padding: 10px 20px;
+    font-size: 18px;
+  }
+
+  .social {
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  .footer p {
+    font-size: 16px;
+    padding: 20px;
+  }
+}
